@@ -1,6 +1,13 @@
 {
   "events": [
     {
+      "siteId": "jacdp-job",
+      "name": "日本臨床発達心理士会 求人情報",
+      "category": "ポータルサイト",
+      "url": "https://jacdp.jp/category/job/",
+      "changedAt": "2026-12-30T03:59:51.756Z"
+    },
+    {
       "siteId": "tokyo-hanaclinic-staff",
       "name": "東京ハナクリニック 医師・スタッフ紹介（採用情報）",
       "category": "医療",
